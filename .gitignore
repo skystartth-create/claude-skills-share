@@ -1,0 +1,32 @@
+# --- Mật khẩu, API key: KHÔNG BAO GIỜ đưa lên kho ---
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*credentials*.json
+*secret*.json
+*token*.json
+
+# --- Video gốc / bản xuất nặng (demo mp4 đi kèm skill vẫn được giữ) ---
+*.mov
+*.mkv
+*.avi
+*.mxf
+*.braw
+*.r3d
+video-projects/
+renders/
+raw/
+
+# --- Tải lại được, không cần lưu ---
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+.cache/
+*.log
+Thumbs.db
+.DS_Store
+desktop.ini
